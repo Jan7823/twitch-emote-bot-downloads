@@ -17,7 +17,13 @@ Alle Versionen und Änderungen: [Releases](https://github.com/Jan7823/twitch-emo
 
 ### Handy (Android)
 
-Eine Windows-Datei (.exe) läuft nicht auf dem Handy. Die Android-Version kommt als APK mit dem nächsten Release auf diese Seite.
+Eine Windows-Datei (.exe) läuft nicht auf dem Handy. Dafür gibt es die Android-Version als APK:
+
+1. Auf dem Handy diesen Link öffnen: [TwitchEmoteBot-Android.apk](https://github.com/Jan7823/twitch-emote-bot-downloads/releases/latest/download/TwitchEmoteBot-Android.apk)
+2. Android fragt, ob du Installationen aus dieser Quelle erlauben willst. Das einmal bestätigen.
+3. Die APK installieren und öffnen.
+
+**Updates auf Android:** Die neue APK aus dem neuesten Release laden und wie beim ersten Mal darüber installieren. Deine Einstellungen bleiben erhalten. Eine automatische Update-Funktion gibt es auf dem Handy noch nicht.
 
 ## Updates
 
